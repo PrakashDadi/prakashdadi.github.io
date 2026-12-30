@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prakash Dadi</title>
+<meta name="claude:search" content="A personal portfolio told as a journey. One route line runs down the page through the cities where Prakash Dadi studied and worked, from Vizag to St. Louis. Visitors read chapters, compare delivery zone maps, watch a warehouse picker, trace a supply network, solve a delivery route, and filter a list of projects. White paper, dark ink and brick red.">
+<meta name="description" content="Prakash Dadi works in supply chain analytics and software in St. Louis. Follow the route from mechanical engineering in Vizag to supply chain optimization.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 25L15 9L26 16' fill='none' stroke='%23a52c2c' stroke-width='3'/%3E%3Cg fill='%23a52c2c'%3E%3Ccircle cx='6' cy='25' r='4'/%3E%3Ccircle cx='15' cy='9' r='4'/%3E%3Ccircle cx='26' cy='16' r='4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to the story</a>
+
+<nav class="top" aria-label="Main">
+  <a class="me" href="#start">Prakash Dadi</a>
+  <div><a href="#story">Story</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  <button id="open-summary" type="button"><span>One-minute summary</span><span>Summary</span></button>
+</nav>
+
+<main>
+<div id="journey">
+  <svg id="spine" aria-hidden="true"><path class="base"/><path class="done"/><circle r="6"/></svg>
+
+  <header id="start">
+    <div class="intro">
+      <h1>Prakash Dadi</h1>
+      <p>I use data, optimization and software to move things along better routes.</p>
+      <div class="go"><a class="btn" href="#story">Read the story</a><button class="btn quiet" type="button" data-summary>One-minute summary</button></div>
+    </div>
+    <img src="images/portrait.webp" width="914" height="1058" alt="Prakash Dadi, smiling slightly, in a navy shirt" fetchpriority="high">
+    <div id="route">
+      <svg aria-hidden="true"></svg>
+      <ol>
+        <li><a href="#vizag"><b>Vizag</b><span>2016–2020</span></a></li>
+        <li><a href="#varanasi"><b>Varanasi</b><span>2019<i>, internship</i></span></a></li>
+        <li><a href="#kolkata"><b>Kolkata</b><span>2020–2023</span></a></li>
+        <li><a href="#st-louis"><b>St. Louis</b><span>Since 2023</span></a></li>
+      </ol>
+    </div>
+  </header>
+
+  <div id="story">
+    <figure class="bleed" id="city"><img loading="lazy" src="images/vizag.webp" width="1920" height="693" alt="Vizag seen from Kailasagiri hill: a curved beach on the Bay of Bengal, the city spread behind it, and the Dolphin's Nose headland on the horizon"><figcaption>Vizag from Kailasagiri hill.</figcaption></figure>
+    <div class="india wrap">
+      <figure id="india">
+        <svg viewBox="0 0 600 740" role="img" aria-label="Map of India marking Vizag, Varanasi and Kolkata, and the teams in Kochi and Tamil Nadu"></svg>
+      </figure>
+      <div class="legs">
+        <section class="chapter" id="vizag" data-city="vizag">
+          <p class="year">2016–2020</p>
+          <h2>Vizag, where I learned how things work</h2>
+          <p class="lead">The route starts on India's east coast. For four years I studied mechanical engineering at Vignan's Institute of Information Technology, in Duvvada on the edge of the city.</p>
+          <p>Vizag is a port city, where the hills run down to the Bay of Bengal and cargo comes and goes every day. I came to study machines. The question of how things move would stay with me.</p>
+          <figure class="place"><img loading="lazy" src="images/vignan.webp" width="1500" height="1442" alt="AGNI, the pale blue Mechanical Engineering block at Vignan's, with rows of arched balconies above a blue sports court"><figcaption>AGNI, the Mechanical Engineering block at Vignan's.</figcaption></figure>
+        </section>
+
+        <section class="chapter" id="varanasi" data-city="varanasi">
+          <p class="year">2019</p>
+          <h2>Two months in Varanasi, and a first taste of research</h2>
+          <p class="lead">In May and June, while still a student at Vignan's, I took an internship in a metallurgy lab at the Indian Institute of Technology (BHU), 849 km north.</p>
+          <p>I made cobalt oxide nanoparticles doped with nickel by microwave refluxing. I examined them with X-ray diffraction and electron microscopes, and assessed their use in energy storage and catalysis.</p>
+          <div class="place duo"><img loading="lazy" src="images/iit-bhu.webp" width="1440" height="712" alt="A cream and red building with a temple spire rising behind green trees"><img loading="lazy" src="images/iit-sign.webp" width="1500" height="739" alt="The backlit stone sign of the Indian Institute of Technology, Banaras Hindu University, in Hindi and English"><p>IIT (BHU), Varanasi.</p></div>
+          <p>Seven years later, in June 2026, research I co-authored on this material appeared in the <i>Journal of Inorganic and Organometallic Polymers and Materials</i>. <a href="https://www.researchgate.net/publication/406231211_Controlled_Ni_Substitution_in_CoO_Spinels_Tailoring_Lattice_and_Redox_for_Superior_Supercapacitors">See the paper</a></p>
+          <figure class="draw lattice"><svg id="lattice" viewBox="0 0 560 330" role="img" aria-label="Drawing of a crystal in which some cobalt atoms are replaced by nickel"></svg>
+            <label for="nickel">Swap cobalt for nickel <input id="nickel" type="range" min="0" max="100" value="30"></label>
+            <figcaption>Nickel in red. A simplified lattice, not the exact crystal structure.</figcaption></figure>
+        </section>
+
+        <section class="chapter" id="btech" data-city="btech">
+          <p class="year">2020</p>
+          <h2>Back at Vignan's, for my B.Tech project</h2>
+          <p class="lead">For the final project of my degree I studied natural convection: how a warm plate moves the air around it with no fan or pump.</p>
+          <p>I ran the numbers, took measurements, and validated the results with ANSYS simulations and instruments. The habit has lasted: build the model, then check it against something real.</p>
+          <figure class="draw"><svg id="heat" viewBox="0 0 560 300" role="img" aria-label="Drawing of warm air rising along a heated vertical plate"></svg><figcaption>Warm air rising along a heated plate. The layer thickens as it climbs. Illustration.</figcaption></figure>
+        </section>
+
+        <section class="chapter" id="kolkata" data-city="kolkata">
+          <p class="year">2020–2023</p>
+          <h2>Kolkata, where I learned to build software</h2>
+          <p class="lead">I joined Tata Consultancy Services in October 2020 as an assistant systems engineer, and spent almost three years as a full-stack developer on two client projects, working with teams at the other end of the country.</p>
+          <figure class="place"><img loading="lazy" src="images/howrah-bridge.webp" width="1500" height="842" alt="The steel lattice of Howrah Bridge in evening light, with buses and palms below"><figcaption>Howrah Bridge, Kolkata.</figcaption></figure>
+          <h3>Southern California Edison <span>October 2020 to May 2022, with a team in Kochi</span></h3>
+          <p>I developed and maintained web and mobile applications, built the services behind them for real-time data processing, and tested them with Jest.</p>
+          <ul class="stack"><li>React</li><li>React Native</li><li>Node.js</li><li>Express</li><li>SQL</li><li>Jest</li></ul>
+          <h3>Nokia <span>May 2022 to July 2023, with a team in Tamil Nadu</span></h3>
+          <p>I designed and developed two internal project management applications, PMAT and CMAT. They gave teams clearer tracking and reporting, with automated workflows and alerts.</p>
+          <ul class="stack"><li>.NET</li><li>Blazor</li><li>Azure</li><li>SQL</li><li>Power Automate</li></ul>
+        </section>
+      </div>
+    </div>
+
+    <figure id="crossing">
+      <svg viewBox="0 -34 1200 554" role="img" aria-label="World map with the shortest path from Kolkata to St. Louis"></svg>
+      <figcaption><strong>13,208 km</strong> Kolkata to St. Louis, by the shortest path over the Arctic.</figcaption>
+    </figure>
+    <section id="flight" aria-label="The flight from India to St. Louis">
+      <div class="wrap">
+        <p class="lead">In 2023 I left India and flew half way round the world to study again.</p>
+        <div class="windows">
+          <figure class="window"><div class="bezel"><div class="pane"><img loading="lazy" src="images/kolkata-night.webp" width="800" height="1031" alt="Victoria Memorial in Kolkata, lit at night"><i class="shade" aria-hidden="true"></i></div></div><figcaption><b>India</b>Leaving a city I knew.</figcaption></figure>
+          <figure class="window"><div class="bezel"><div class="pane"><img loading="lazy" src="images/flight.webp" width="800" height="1067" alt="An aircraft wing above a sea of cloud at sunset"><i class="shade" aria-hidden="true"></i></div></div><figcaption><b>In the air</b>Following the sun west.</figcaption></figure>
+          <figure class="window"><div class="bezel"><div class="pane"><img loading="lazy" src="images/arch.webp" width="720" height="960" alt="The Gateway Arch and St. Louis skyline at dusk, seen across the Mississippi River"><i class="shade" aria-hidden="true"></i></div></div><figcaption><b>St. Louis</b>The Arch, and a new start.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <figure class="bleed" id="arch"><img loading="lazy" src="images/st-louis.webp" width="1920" height="1100" alt="St. Louis at dusk, with the Gateway Arch and downtown lights reflected in the Mississippi River"><figcaption>St. Louis, home since 2023.</figcaption></figure>
+
+    <section class="chapter wrap" id="st-louis" data-side="right">
+      <div class="two">
+        <div>
+          <p class="year">2023–2025</p>
+          <h2>St. Louis, to learn how systems stay secure</h2>
+          <p class="lead">I moved to the University of Missouri–St. Louis for a master's degree in information systems, technology and cybersecurity, completed in May 2025.</p>
+          <p>In January 2024 I became a graduate research assistant in the university's <a href="https://www.umsl.edu/business/departments/supply-chain/research/lasca/lab-researchers.html">Laboratory of Advanced Supply Chain Analytics</a>, working with Dr. Haitao Li on an NSF Convergence Accelerator project.</p>
+          <p>I arrived as a software developer. That lab is where software met supply chains, and it changed my direction.</p>
+        </div>
+        <figure class="tall"><img loading="lazy" src="images/graduation-2025.webp" width="1152" height="1536" alt="Prakash in cap and gown, holding a red diploma cover in front of rows of empty arena seats"><figcaption>The first master's degree, May 2025.</figcaption></figure>
+      </div>
+      <figure class="campus"><img loading="lazy" src="images/umsl-campus.webp" width="1600" height="958" alt="The Millennium Student Center at the University of Missouri–St. Louis, a brick building with a round glass front and green copper roofs"><figcaption>The Millennium Student Center, University of Missouri–St. Louis.</figcaption></figure>
+      <dl class="rows">
+        <div><dt>SENSD decision support</dt><dd>Developed a web platform for designing and optimizing poultry supply networks, with Django, Gurobi and ArcGIS, deployed on AWS.</dd></div>
+        <div><dt>Blood supply chain</dt><dd>Contributed to a decentralized application in Go and Hyperledger Fabric that makes blood traceable from one end of its network to the other.</dd></div>
+        <div><dt>Data projects</dt><dd>Predicted customer churn for the Graybar project, with recall of 0.84 for high-value customers. Analyzed over 300,000 Olympic records, and built financial dashboards in Power BI.</dd></div>
+        <div><dt>Security projects</dt><dd>Defended machine learning models against adversarial attacks, and studied Trusted Platform Modules for secure boot, attestation and encryption.</dd></div>
+        <div><dt>Cyber defense</dt><dd>Placed 5th in the Midwest regional of the Collegiate Cyber Defense Competition, February 2025. Volunteered at STL CyberCon.</dd></div>
+        <div><dt>Mentoring club</dt><dd>Treasurer of the Information Systems Mentoring Club, January 2024 to May 2025.</dd></div>
+      </dl>
+      <div class="pair">
+        <figure><img loading="lazy" src="images/cave.webp" width="1800" height="1200" alt="Prakash and friends in helmets and headlamps beside a large cave formation"><figcaption>Underground with the Adventure Club, April 2024.</figcaption></figure>
+        <figure><img loading="lazy" src="images/rise-academy.webp" width="1200" height="1600" alt="Prakash holding a RISE Academy certificate in front of a red University of Missouri–St. Louis backdrop"><figcaption>RISE Academy Student Achievement Award, May 2025.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="chapter" id="supply-chain" data-side="left">
+      <div class="wrap">
+        <div class="two open">
+          <div class="intro5">
+            <p class="year">2025–2026</p>
+            <h2>Still St. Louis, and the work that joins it all up</h2>
+            <p class="lead">I stayed for a second master's degree, in supply chain analytics. Engineering, software and data now had one subject: how goods get where they need to be.</p>
+            <p>I kept my place in the research lab, took on projects with real companies, and helped run the student club that brings the industry to campus.</p>
+          </div>
+          <figure class="tall"><img loading="lazy" src="images/portrait-dark.webp" width="1300" height="1734" alt="Prakash in a dark zip-neck sweater, with snow on the evergreens behind"><figcaption>St. Louis, November 2025.</figcaption></figure>
+        </div>
+
+        <dl class="rows">
+          <div><dt>DIZOLV, Houston</dt><dd>Supply chain data analyst, August 2025 to February 2026. Designed a network model that balances cost, service and carbon. <a href="#network">See the network</a></dd></div>
+          <div><dt>Last-mile delivery with Grimco</dt><dd>Started as a class project on vehicle delivery, then became faculty-led research that cut average daily route distance by 10.8%. <a href="#zoning">See the zones</a></dd></div>
+          <div><dt>Warehouse slotting with Grimco</dt><dd>Modeled where each product should sit, with a simulator that shows how far pickers walk. <a href="#slotting">See the warehouse</a></dd></div>
+          <div><dt>Schnuck Markets</dt><dd>Data analyst intern, 2026. Used BigQuery to bring insights and recommendations to departments across the company, and automated reports with Google-based agentic systems. Internship completed.</dd></div>
+          <div><dt>IEEE SysCon 2026</dt><dd>Co-authored a paper on a secure, scalable web architecture for fiber-optic sensing. <a href="https://www.researchgate.net/publication/404721898_A_Unified_Web_Architecture_for_Secure_and_Scalable_Fiber-optic_Sensing_System_Management">See the paper</a></dd></div>
+        </dl>
+
+        <div class="places">
+          <div>
+            <h3>Where the work happened</h3>
+            <p>One city, and one project down the road in Texas. Choose a place to find it on the map.</p>
+            <ul id="places">
+              <li><button type="button" data-p="umsl" aria-pressed="true"><b>University of Missouri–St. Louis</b><span>One University Boulevard, St. Louis. Both degrees, and the research lab.</span></button></li>
+              <li><button type="button" data-p="grimco" aria-pressed="false"><b>Grimco</b><span>11745 Sappington Barracks Road, St. Louis. Delivery zones and warehouse slotting.</span></button></li>
+              <li><button type="button" data-p="schnucks" aria-pressed="false"><b>Schnuck Markets</b><span>11420 Lackland Road, St. Louis. Data analyst internship.</span></button></li>
+              <li><button type="button" data-p="dizolv" aria-pressed="false"><b>DIZOLV</b><span>Houston, Texas. Supply network design.</span></button></li>
+            </ul>
+          </div>
+          <figure>
+            <div class="maps"><svg id="stl-map" viewBox="0 0 900 790" role="img" aria-label="Map of St. Louis marking the University of Missouri–St. Louis, Grimco and Schnuck Markets, with the Gateway Arch"></svg><svg id="us-map" viewBox="0 0 975 610" role="img" aria-label="Map of the United States with a line from St. Louis to Houston, Texas"></svg></div>
+            <figcaption>Company addresses are headquarters. Grimco and Schnucks are placed by ZIP code, shaded on the map.</figcaption>
+          </figure>
+        </div>
+
+        <div class="win">
+          <img loading="lazy" src="images/award.webp" width="1200" height="1600" alt="Prakash in a cream blazer holding a glass award">
+          <div>
+            <h3>First place, graduate division</h3>
+            <p>In February 2026 my team of four won the graduate division of the Midwest Gateway Supply Chain Student Case Competition, hosted at UMSL with ASCM. It drew 17 teams from 14 universities, and the win earned a place in the global round. <a href="https://blogs.umsl.edu/news/2026/02/23/supply-chain-case-competition-2026/">Read the UMSL story</a></p>
+            <img loading="lazy" src="images/competition-team.webp" width="1600" height="1201" alt="Prakash and four others standing together with the award">
+          </div>
+          <img loading="lazy" src="images/trophy.webp" width="1100" height="1467" alt="Glass trophy engraved 2026 Midwest Gateway Supply Chain Student Case Competition, 1st Place, Graduate Division">
+        </div>
+
+        <figure class="stage"><img loading="lazy" src="images/best-student.webp" width="1280" height="720" alt="Prakash receiving an award on a red-lit stage, with a portrait and citation on the screen above"><figcaption><strong>Best student, supply chain analytics</strong>Recognized on stage by the Ed G. Smith College of Business in spring 2026, for academic excellence with a 3.86 GPA, research on a cloud-based decision support system, and club leadership.</figcaption></figure>
+
+        <div class="club">
+          <div><h3>Bringing the industry to campus</h3><p>As vice president of the Supply Chain and Transportation Club, from May 2025 to August 2026, I worked with faculty and the Supply Chain Advisory Board. We hosted some events at UMSL and took part in others, and I spoke for students in board meetings.</p></div>
+          <div class="trio">
+            <figure><img loading="lazy" src="images/club-team.webp" width="800" height="1067" alt="Seven club members, Prakash among them, in front of a red university banner"><figcaption>The club team at a networking event.</figcaption></figure>
+            <figure><img loading="lazy" src="images/club-event.webp" width="1280" height="960" alt="Students, faculty and industry guests standing on indoor steps between red university banners"><figcaption>Students, faculty and industry guests at UMSL.</figcaption></figure>
+            <figure><img loading="lazy" src="images/board.webp" width="1280" height="960" alt="A board meeting in a tiered classroom, with one person standing to speak"><figcaption>A meeting with the advisory board.</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="field">
+          <figure><img loading="lazy" src="images/modot-center.webp" width="1700" height="1275" alt="A control room with curved desks facing a wall of live highway camera screens, under the words Transportation Management Center"></figure>
+          <figure><img loading="lazy" src="images/modot-podium.webp" width="1100" height="1467" alt="Prakash at a wooden lectern with a MoDOT plate, looking toward the camera screens"></figure>
+          <div><h3>Where the roads are watched</h3><p>In March 2026 I visited the Missouri Department of Transportation's Transportation Management Center. A wall of highway cameras is a good reminder that every route on a map is a real road, with real traffic on it.</p></div>
+        </div>
+      </div>
+
+      <figure class="bleed"><img loading="lazy" src="images/graduation-2026.webp" width="1672" height="941" alt="Prakash in cap and gown, holding a red diploma cover, walking past the stage at commencement"><figcaption>Photo: Derik Holtmann</figcaption></figure>
+      <div class="wrap finish">
+        <p class="year">December 2026</p>
+        <h2>Two master's degrees, one direction</h2>
+        <p class="lead">Information systems and cybersecurity taught me to build systems people can rely on. Supply chain analytics gave me the problem I want to spend them on.</p>
+      </div>
+      <figure class="bleed crowd"><img loading="lazy" src="images/graduation-crowd.webp" width="1672" height="941" alt="Prakash smiling in a crowd of graduates, holding a red diploma cover above their head"><figcaption>Photo: Derik Holtmann. <a href="https://blogs.umsl.edu/news/2026/12/21/fall-2026-commencement-photo-gallery/">Featured by UMSL Daily</a></figcaption></figure>
+      <div class="wrap news">
+        <h3>In UMSL Daily</h3>
+        <ul>
+          <li><time datetime="2026-12-21">December 21, 2026</time><a href="https://blogs.umsl.edu/news/2026/12/21/fall-2026-commencement-photo-gallery/">Fall 2026 commencement photo gallery</a><p>The university's news site led its gallery story with a photograph of me holding up my diploma cover.</p></li>
+          <li><time datetime="2026-02-23">February 23, 2026</time><a href="https://blogs.umsl.edu/news/2026/02/23/supply-chain-case-competition-2026/">Midwest Gateway Supply Chain Student Case Competition</a><p>The report on the two-day competition names our team as the graduate division winner.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="chapter wrap" id="contact" data-side="right">
+      <div class="two next">
+        <img loading="lazy" src="images/portrait-blue.webp" width="1184" height="1579" alt="Prakash smiling in a pale blue sweater, with snow on the evergreens behind">
+        <div>
+          <p class="year">Next</p>
+          <h2>The line keeps going</h2>
+          <p class="lead">I am open to conversations in supply chain and analytics. If you have a network, a warehouse or a set of routes that could work better, I would like to hear about it.</p>
+          <p class="mail"><a href="mailto:dadi.prakash.edu@gmail.com">dadi.prakash.edu@gmail.com</a> <button id="copy" type="button">Copy</button></p>
+          <p class="links"><a href="https://www.linkedin.com/in/dadiprakash88/">LinkedIn</a><a href="https://github.com/PrakashDadi">GitHub</a><a id="vcf" href="prakash-dadi.vcf" download hidden>Save my contact</a></p>
+          <div class="qr"><img src="images/contact-qr.svg" width="132" height="132" alt="QR code containing Prakash's contact card"><p>Met in person? Scan this to save my contact.</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div id="work">
+  <section class="case" id="zoning">
+    <div class="wrap">
+      <h2>Better delivery zones, shorter days on the road</h2>
+      <div class="split">
+        <div>
+          <p><b>Problem.</b> A distributor delivers across 126 St. Louis ZIP codes with three trucks, one for each fixed zone. Poorly drawn zones mean longer routes and uneven days for drivers.</p>
+          <p><b>What I did.</b> I built a solver that draws the zones and the daily routes together. A genetic algorithm proposes connected zones, LKH-3 routes every day of deliveries, and Gurobi certifies the final routes.</p>
+          <ol class="flow grew"><li><strong>Class project</strong>January to May 2026, with Grimco. Assigned ZIP codes to vehicles, solved each route, and put it all on an interactive map.</li><li><strong>Research</strong>From June 2026. Zones and routes solved together, then tested on days the solver had never seen.</li></ol>
+          <p><b>Result.</b> On 23 days of real deliveries, 868 stops in all, the average daily distance fell by 10.8%.</p>
+          <dl class="skills"><div><dt>Optimization</dt><dd>Mixed-integer programming, traveling salesman problem, vehicle routing with time windows</dd></div><div><dt>Search</dt><dd>Genetic algorithms, zone contiguity, workload balance</dd></div><div><dt>Data</dt><dd>Stop cleaning, distance matrices, geospatial analysis</dd></div><div><dt>Proof</dt><dd>Held-out days, simulated data, comparison with current zones</dd></div></dl>
+          <ul class="stack"><li>Python</li><li>Gurobi</li><li>LKH-3</li><li>pandas</li><li>Shapely</li><li>Leaflet</li></ul>
+          <p class="tools">Grimco project and faculty-led research, University of Missouri–St. Louis.</p>
+        </div>
+        <figure class="zones">
+          <div class="miles"><p><strong>339.0</strong> miles a day<span>Company zones</span></p><p><strong>302.3</strong> miles a day<span>Optimized zones</span></p></div>
+          <svg id="zones" role="img" aria-label="Map of St. Louis ZIP codes. Company zones to the left of the divider, optimized zones to the right."></svg>
+          <label for="wipe">Drag to compare <input id="wipe" type="range" min="0" max="100" value="50"></label>
+          <figcaption>All three trucks combined. Shows the 117 ZIP codes that have a mapped boundary; 31 of them change zone.</figcaption>
+        </figure>
+      </div>
+      <div class="tests" role="list">
+        <div role="listitem"><strong>10.8%</strong><i style="--v:10.8"></i><p>shorter on 23 days of real St. Louis deliveries</p></div>
+        <div role="listitem"><strong>7.3%</strong><i style="--v:7.3"></i><p>shorter on 43 later days the solver had not seen, from a simulated data set</p></div>
+        <div role="listitem"><strong>13.7%</strong><i style="--v:13.7"></i><p>shorter in a constructed Chicago test case, 10 zones over 86 days, built from Amazon records</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case" id="slotting">
+    <div class="wrap">
+      <h2>Where to put things so people walk less</h2>
+      <div class="split flip">
+        <div>
+          <p><b>Problem.</b> In a warehouse, much of the work is walking. Distance depends on where each product sits, and on the path the picker takes to collect an order.</p>
+          <p><b>What I did.</b> I modeled product placement using ABC classification and item movement, then built a simulator that replays orders under different layouts and routing methods.</p>
+          <p><b>Result.</b> A tool that compares current and proposed placement, order by order, before anyone moves a pallet.</p>
+          <dl class="skills"><div><dt>Analysis</dt><dd>ABC classification, item movement, machine learning</dd></div><div><dt>Optimization</dt><dd>Slotting model, linear programming, cart capacity</dd></div><div><dt>Simulation</dt><dd>Order replay, four routing methods, heatmaps</dd></div></dl>
+          <ul class="stack"><li>Python</li><li>Gurobi</li><li>pandas</li><li>NumPy</li><li>Streamlit</li><li>Plotly</li><li>Excel</li></ul>
+          <p class="tools">Grimco project, University of Missouri–St. Louis.</p>
+        </div>
+        <figure class="pick">
+          <div class="chips" id="methods" role="group" aria-label="Routing method"></div>
+          <svg id="floor" viewBox="0 0 640 400" role="img" aria-label="Warehouse floor with eight aisles and a picker's route"></svg>
+          <div id="bars"></div>
+          <button class="btn quiet" id="new-order" type="button">New order</button>
+          <figcaption>Try the four routing methods from the simulator. The layout and orders here are made up.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="case" id="network">
+    <div class="wrap">
+      <h2>One network, balancing cost, speed and carbon</h2>
+      <div class="split">
+        <div>
+          <p><b>Problem.</b> A supply network has to keep its service promises without holding too much stock, spending too much on transport, or emitting too much carbon.</p>
+          <p><b>What I did.</b> I modeled the network as a graph and optimized sourcing, inventory position, safety stock and transport mode together, allowing for uncertain demand and lead times.</p>
+          <p><b>Result.</b> Scenario and sensitivity analysis that showed decision makers what each choice costs in money, risk and emissions.</p>
+          <dl class="skills"><div><dt>Modeling</dt><dd>Network graph, sourcing, transport mode, safety stock</dd></div><div><dt>Uncertainty</dt><dd>Variable demand and lead times, scenario planning</dd></div><div><dt>Decisions</dt><dd>Cost, service and carbon trade-offs, sensitivity analysis</dd></div></dl>
+          <ul class="stack"><li>Python</li><li>Gurobi</li><li>Excel</li></ul>
+          <p class="tools">DIZOLV, Houston.</p>
+        </div>
+        <figure class="net">
+          <div class="chips" id="modes" role="group" aria-label="Transport from suppliers"></div>
+          <svg id="net" viewBox="0 0 640 400" role="group" aria-label="Supply network. Choose a node to trace its path to the customer."></svg>
+          <p id="trace" aria-live="polite"></p>
+          <figcaption>Hover over or tap a supplier to trace its path. All names and figures here are sample data.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="solve">
+    <div class="wrap split">
+      <div>
+        <h2>Your turn: solve a route</h2>
+        <p>Start at the depot. Tap the stops in the order you would drive them, then see how close you came to the shortest route.</p>
+        <p id="score" aria-live="polite"></p>
+        <div class="go"><button class="btn" id="best" type="button">Show the shortest route</button><button class="btn quiet" id="again" type="button">Clear my route</button><button class="btn quiet" id="fresh" type="button">New stops</button></div>
+        <p class="tools">Tap an empty spot to add a stop, up to 11. This small demonstration checks every possible order in your browser. It is separate from my research solver.</p>
+      </div>
+      <svg id="board" viewBox="0 0 600 460" role="group" aria-label="Delivery map with a depot and stops"></svg>
+    </div>
+  </section>
+</div>
+
+<section id="projects" class="wrap">
+  <h2>Every project, and what it took</h2>
+  <p class="lead">Choose a field, or a tool to see where I have used it.</p>
+  <div class="chips" id="filters" role="group" aria-label="Filter projects by field"></div>
+  <div id="toolkit" role="group" aria-label="Filter projects by tool"></div>
+  <p id="count" aria-live="polite"></p>
+  <ul id="list"><li>Loading projects.</li></ul>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Prakash Dadi, St. Louis, Missouri</p>
+    <p class="links"><a href="#start">Back to the start</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/dadiprakash88/">LinkedIn</a><a href="https://github.com/PrakashDadi">GitHub</a></p>
+    <details class="credits"><summary>Photo credits</summary><p>Vizag: <a href="https://commons.wikimedia.org/wiki/File:Vizag_View_from_Kailasagiri.jpg">Av9</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped. Howrah Bridge: <a href="https://commons.wikimedia.org/wiki/File:Beautiful_Howrah_bridge.jpg">Pratik Das Gupta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Victoria Memorial: <a href="https://commons.wikimedia.org/wiki/File:Victoria_Memorial_Kolkata_at_night.jpg">DeepanjanGhosh</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped. Airplane wing: <a href="https://unsplash.com/photos/the-wing-of-an-airplane-as-the-sun-sets-M9cTv13zJ9Q">Jake Nackos</a>, Unsplash. Gateway Arch: <a href="https://commons.wikimedia.org/wiki/File:Gateway_Arch_St._Louis_from_Illinois_(34133084122).jpg">Mobilus In Mobili</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped. St. Louis at night: <a href="https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend.jpg">Daniel Schwen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped. Millennium Student Center: <a href="https://commons.wikimedia.org/wiki/File:UMSL_01.jpg">Suobara</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped.</p></details>
+  </div>
+</footer>
+
+<dialog id="summary" aria-labelledby="sum-title">
+  <button class="close" type="button" aria-label="Close summary">Close</button>
+  <h2 id="sum-title">Prakash in one minute</h2>
+  <p class="lead">Supply chain and data analyst with a software background: about three years building full-stack applications, and two master's degrees, in supply chain analytics and in information systems and cybersecurity.</p>
+  <dl class="rows">
+    <div><dt>Recent work</dt><dd>Data analyst intern at Schnuck Markets (2026, completed). Supply chain data analyst at DIZOLV (2025–2026). Graduate research assistant at UMSL (since 2024).</dd></div>
+    <div><dt>Strongest result</dt><dd>Cut average daily route distance by 10.8% against a company's current zones, on 23 days of real deliveries.</dd></div>
+    <div><dt>Recognition</dt><dd>First place, graduate division, with a team of four at the 2026 Midwest supply chain case competition. Best student award, supply chain analytics, 2026. Two co-authored publications in 2026.</dd></div>
+    <div><dt>Education</dt><dd>MS, supply chain analytics, December 2026. MS, information systems, technology and cybersecurity, 2025. B.Tech, mechanical engineering, Vignan's Institute of Information Technology, 2016 to 2020.</dd></div>
+    <div><dt>Tools</dt><dd>Python, SQL, Gurobi, Power BI, Tableau, R, React, .NET, Django, Azure, AWS.</dd></div>
+    <div><dt>Contact</dt><dd><a href="mailto:dadi.prakash.edu@gmail.com">dadi.prakash.edu@gmail.com</a>, <a href="https://www.linkedin.com/in/dadiprakash88/">LinkedIn</a></dd></div>
+  </dl>
+</dialog>
+<dialog id="viewer" aria-label="Photo viewer">
+  <button class="close" type="button">Close</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <div class="turn"><button class="btn quiet" type="button" data-step="-1">Previous</button><p aria-live="polite"></p><button class="btn quiet" type="button" data-step="1">Next</button></div>
+</dialog>
+<script src="main.js"></script>
+</body>
+</html>
